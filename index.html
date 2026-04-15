@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Meu Portfólio</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <style>
+      :root {
+        --glass: rgba(255, 255, 255, 0.1);
+        --border: rgba(255, 255, 255, 0.2);
+        --text: #ffffff;
+        --accent: #00d2ff;
+      }
+
+      body {
+        margin: 0;
+        padding: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        background: radial-gradient(circle at center, #24243e, #0f0c29);
+        font-family: "Segoe UI", sans-serif;
+        color: var(--text);
+      }
+
+      .container {
+        width: 90%;
+        max-width: 400px;
+        text-align: center;
+        padding: 40px 20px;
+        background: var(--glass);
+        backdrop-filter: blur(15px);
+        border: 1px solid var(--border);
+        border-radius: 30px;
+        box-shadow: 0 25px 45px rgba(0, 0, 0, 0.5);
+      }
+
+      .profile-img {
+        width: 110px;
+        height: 110px;
+        border-radius: 50%;
+        border: 4px solid var(--accent);
+        margin-bottom: 15px;
+        object-fit: cover;
+      }
+
+      h1 {
+        font-size: 1.6rem;
+        margin-bottom: 5px;
+        letter-spacing: 1px;
+      }
+      p {
+        font-size: 0.9rem;
+        color: #aaa;
+        margin-bottom: 30px;
+      }
+
+      .links {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      .link-card {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 16px;
+        text-decoration: none;
+        color: white;
+        background: rgba(255, 255, 255, 0.08);
+        border: 1px solid var(--border);
+        border-radius: 15px;
+        transition: 0.4s all cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        font-weight: 600;
+        position: relative;
+      }
+
+      .link-card i {
+        position: absolute;
+        left: 20px;
+        font-size: 1.3rem;
+      }
+
+      /* Efeito de Hover */
+      .link-card:hover {
+        background: var(--text);
+        color: #0f0c29;
+        transform: scale(1.05);
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+      }
+
+      /* Cores de destaque nos ícones ao passar o mouse */
+      .instagram:hover i {
+        color: #e1306c;
+      }
+      .tiktok:hover i {
+        color: #fe2c55;
+      }
+      .github:hover i {
+        color: #333;
+      }
+      .whatsapp:hover i {
+        color: #25d366;
+      }
+      .discord:hover i {
+        color: #5865f2;
+      }
+
+      footer {
+        margin-top: 30px;
+        font-size: 0.75rem;
+        opacity: 0.5;
+        letter-spacing: 1px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <img
+        src="https://github.com/identicons/johndoe.png"
+        alt="Avatar"
+        class="profile-img"
+      />
+
+      <h1>Rafael</h1>
+      <p>desenvolvedor</p>
+
+      <div class="links">
+        <a
+          href="https://www.instagram.com/rafaa_sousxx"
+          target="_blank"
+          class="link-card instagram"
+        >
+          <i class="fab fa-instagram"></i> Instagram
+        </a>
+
+        <a
+          href="https://www.tiktok.com/@b0rizy._"
+          target="_blank"
+          class="link-card tiktok"
+        >
+          <i class="fab fa-tiktok"></i> TikTok
+        </a>
+
+        <a
+          href="https://github.com/borizy"
+          target="_blank"
+          class="link-card github"
+        >
+          <i class="fab fa-github"></i> GitHub
+        </a>
+
+        <a
+          href="https://wa.me/5534999936104"
+          target="_blank"
+          class="link-card whatsapp"
+        >
+          <i class="fab fa-whatsapp"></i> WhatsApp
+        </a>
+
+        <a
+          href="https://discord.gg/b0rizy"
+          target="_blank"
+          class="link-card discord"
+        >
+          <i class="fab fa-discord"></i> Discord
+        </a>
+      </div>
+
+      <footer>&copy; 2026 • FEITO POR RAFAEL</footer>
+    </div>
+  </body>
+</html>
